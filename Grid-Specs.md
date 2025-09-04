@@ -1,12 +1,12 @@
 # Grid Spacing
 
-![Grid Spec](url)
-
 * The most important measurement for Pedalgrid is the grid spacing. This is defined as 11.9mm, or 15/32".
 * Note that metric units should always be considered the definitive unit.
 * Exactly 6 units apart (71.4mm) we have the two slots that pedals screw into.
   * These can be of arbitrary length.
 * Hole and slot diameter is 6mm.
+
+![Grid Spec](https://raw.githubusercontent.com/GhostNoteAudio/Pedalgrid/refs/heads/main/Images/Grid%20Spec.png)
 
 # Fasteners
 
@@ -28,16 +28,17 @@ Interface plates are the "glue" between your pedals and the pedalboard. They com
 
 ## Pedal Interface Types
 
-* A - Adhesive attachment. Use silicone-based adhesive pads to affix plates to pedals.
 * S - Screw attachment. Uses existing screw-mounts to affix to the pedal's existing baseplate.
-* I - Integrated attachment. Pedal has its own integrated M4 threads. No interfacing needed.
+* V - Vertical screw attachment. Uses existing screw-mounts on the sides of the pedal, rather than on the bottom. Requires a 90 degree bracket.
+* A - Adhesive attachment. Use silicone-based adhesive pads to affix plates to pedals.
 * C - Clamp/Clip attachment.
 * H - Hook & Loop. Flat plate for attaching pedals with existing hook-loop attachments
+* I - Integrated attachment. Pedal has its own integrated M4 threads and no interfacing is needed.
 
 ## Board Interface Types
 
-* F - Fixed position screws
-* S - Slide nuts, vertical direction
+* F - Fixed position screws. Uses threaded holes in the plate, or metal inserts, which sit flush with the bottom of the plate.
+* S - Slide nuts, allow for adjustment of the pedal in the Y axis.
 * RF - Rivnuts, protrude through the interface plate. A spacer may needed to fasten to the board.
 * RS - Sliding Rivnuts, protrude through board. A spacer may needed to fasten to the board.
 
